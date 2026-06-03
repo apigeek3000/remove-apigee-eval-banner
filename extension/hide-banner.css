@@ -1,0 +1,8 @@
+/*
+ * Instantly hide the Apigee trial-expiry / evaluation banner.
+ * Injected at document_start so the banner never flashes on screen.
+ * content.js removes the element entirely as a follow-up.
+ */
+trial-expiry-banner {
+  display: none !important;
+}

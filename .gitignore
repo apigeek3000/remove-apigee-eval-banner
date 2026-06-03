@@ -1,0 +1,8 @@
+# Your real manifest. Kept out of git because corp-managed Chrome users add a
+# personal `key` here to pin the extension's ID — we never want that pushed.
+# Copy manifest.example.json -> manifest.json to create it (see README).
+extension/manifest.json
+
+# OS / tooling cruft
+.DS_Store
+node_modules/

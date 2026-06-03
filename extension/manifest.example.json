@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Remove Apigee Eval Banner",
+  "version": "1.0.0",
+  "description": "Removes the Apigee evaluation / trial-expiry banner from the Google Cloud console.",
+  "content_scripts": [
+    {
+      "matches": ["https://console.cloud.google.com/*"],
+      "css": ["hide-banner.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
