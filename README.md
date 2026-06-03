@@ -50,7 +50,7 @@ Open or refresh `console.cloud.google.com` — the Apigee trial/eval banner is g
 
 ## Corp-managed Chrome: add a `key` to the manifest
 
-Google-managed Chrome enforces an enterprise policy (`chrome://policy` →
+Corp-managed Chrome may enforce an enterprise policy (`chrome://policy` →
 `ExtensionSettings`) that blocks extensions from running on `*://*.google.com`
 **unless the extension's ID is allow-listed**. An unpacked extension normally gets
 a random ID that changes, so it can't be allow-listed. Adding a top-level `key` to
